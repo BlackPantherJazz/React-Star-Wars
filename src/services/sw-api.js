@@ -11,3 +11,6 @@ export async function getStarshipsByUrl(url) {
   if (!res.ok) throw new Error(`SWAPI responded with ${res.status}`);
   return res.json();
 }
+
+
+
